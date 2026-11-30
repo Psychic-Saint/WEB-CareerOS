@@ -4086,3 +4086,48 @@ Process @ SandForce  score=15  → rejected
 13:56:12  INFO     job_pipeline.auto_apply  auto_apply: Dropbox: Program Manager, Customer Programs @ Unknown  [generic]
 13:56:16  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
 13:56:16  INFO     run_daily  Dropbox: Program Manager, Customer Programs → escalated  (captcha_detected)
+16:28:52  INFO     run_daily  === DISCOVERY ===
+16:28:53  INFO     job_pipeline.discovery  RemoteOK: 1 matching
+16:28:53  INFO     job_pipeline.discovery  Jobicy: 3 matching
+16:28:54  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+16:28:55  INFO     job_pipeline.discovery  WeWorkRemotely: 3 matching
+16:28:55  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+16:28:56  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+16:28:56  INFO     job_pipeline.discovery  Himalayas: 0 matching
+16:28:56  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+16:29:12  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+16:29:12  INFO     job_pipeline.discovery  Total unique jobs across all sources: 7
+16:29:12  INFO     run_daily  Discovered 7 total, 6 new
+16:29:12  INFO     run_daily  === SCORING ===
+16:29:17  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:17  INFO     run_daily  ✓ Ergomed: Clinical Project Manager (can be based anywhere in the Europe) @ Unknown  score=42  → approved
+16:29:21  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:21  INFO     run_daily  ✗ Reddit: Machine Learning Manager, Feed Relevance (Retrieval) @ Unknown  score=15  → rejected
+16:29:25  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:25  INFO     run_daily  ✓ AbbVie: Study Project Manager II @ Unknown  score=52  → approved
+16:29:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:29  INFO     run_daily  ✗ Lead Bioinformatics & Machine Learning Scientist @ Natera  score=12  → rejected
+16:29:34  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:34  INFO     run_daily  ✓ Project Manager @ GridUnity  score=62  → approved
+16:29:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:38  INFO     run_daily  ✓ Project Manager @ Enable  score=52  → approved
+16:29:38  INFO     run_daily  === AUTO-APPLY ===
+16:29:38  INFO     run_daily  4 job(s) to attempt
+16:29:41  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:41  INFO     job_pipeline.auto_apply  auto_apply: Project Manager @ GridUnity  [generic]
+16:29:48  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+16:29:49  INFO     job_pipeline.auto_apply  ✓ CV attached
+16:29:50  INFO     run_daily  Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:29:56  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:29:56  INFO     job_pipeline.auto_apply  auto_apply: AbbVie: Study Project Manager II @ Unknown  [generic]
+16:30:00  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+16:30:00  INFO     run_daily  AbbVie: Study Project Manager II → escalated  (captcha_detected)
+16:30:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:30:06  INFO     job_pipeline.auto_apply  auto_apply: Project Manager @ Enable  [generic]
+16:30:13  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+16:30:13  INFO     job_pipeline.auto_apply  ✓ CV attached
+16:30:14  INFO     run_daily  Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:30:20  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:30:20  INFO     job_pipeline.auto_apply  auto_apply: Ergomed: Clinical Project Manager (can be based anywhere in the Europe) @ Unknown  [generic]
+16:30:24  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+16:30:24  INFO     run_daily  Ergomed: Clinical Project Manager (can be based anywhere in the Europe) → escalated  (captcha_detected)
