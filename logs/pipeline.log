@@ -4131,3 +4131,53 @@ Process @ SandForce  score=15  → rejected
 16:30:20  INFO     job_pipeline.auto_apply  auto_apply: Ergomed: Clinical Project Manager (can be based anywhere in the Europe) @ Unknown  [generic]
 16:30:24  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
 16:30:24  INFO     run_daily  Ergomed: Clinical Project Manager (can be based anywhere in the Europe) → escalated  (captcha_detected)
+23:23:44  INFO     run_daily  === DISCOVERY ===
+23:23:45  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+23:23:45  INFO     job_pipeline.discovery  Jobicy: 0 matching
+23:23:45  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+23:23:46  INFO     job_pipeline.discovery  WeWorkRemotely: 5 matching
+23:23:46  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+23:23:46  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+23:23:46  INFO     job_pipeline.discovery  Himalayas: 0 matching
+23:23:46  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+23:24:01  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+23:24:01  INFO     job_pipeline.discovery  Total unique jobs across all sources: 7
+23:24:01  INFO     run_daily  Discovered 7 total, 6 new
+23:24:01  INFO     run_daily  === SCORING ===
+23:24:07  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:07  INFO     run_daily  ✓ Bybit: Senior Learning & Development Director @ Unknown  score=52  → approved
+23:24:12  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:12  INFO     run_daily  ✓ Apryse: Project Manager, Business Transformation @ Unknown  score=72  → approved
+23:24:16  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:16  INFO     run_daily  ✓ Anovia: Project Coordinator @ Unknown  score=62  → approved
+23:24:20  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:20  INFO     run_daily  ✓ Ergomed: Project Manager (Oncology/Neurology) @ Unknown  score=52  → approved
+23:24:25  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:25  INFO     run_daily  ✓ Turnitin, LLC: Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote) @ Unknown  score=58  → approved
+23:24:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:29  INFO     run_daily  ✓ Senior Project Manager, Market Research (Remote) @ M3USA  score=52  → approved
+23:24:29  INFO     run_daily  === AUTO-APPLY ===
+23:24:29  INFO     run_daily  6 job(s) to attempt
+23:24:32  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:32  INFO     job_pipeline.auto_apply  auto_apply: Apryse: Project Manager, Business Transformation @ Unknown  [generic]
+23:24:37  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+23:24:37  INFO     run_daily  Apryse: Project Manager, Business Transformation → escalated  (captcha_detected)
+23:24:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:43  INFO     job_pipeline.auto_apply  auto_apply: Anovia: Project Coordinator @ Unknown  [generic]
+23:24:47  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+23:24:47  INFO     run_daily  Anovia: Project Coordinator → escalated  (captcha_detected)
+23:24:53  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:24:53  INFO     job_pipeline.auto_apply  auto_apply: Turnitin, LLC: Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote) @ Unknown  [generic]
+23:24:58  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+23:24:58  INFO     run_daily  Turnitin, LLC: Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote) → escalated  (captcha_detected)
+23:25:04  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:25:04  INFO     job_pipeline.auto_apply  auto_apply: Bybit: Senior Learning & Development Director @ Unknown  [generic]
+23:25:09  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+23:25:10  INFO     run_daily  Bybit: Senior Learning & Development Director → escalated  (captcha_detected)
+23:25:16  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:25:16  INFO     job_pipeline.auto_apply  auto_apply: Ergomed: Project Manager (Oncology/Neurology) @ Unknown  [generic]
+23:25:19  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+23:25:19  INFO     run_daily  Ergomed: Project Manager (Oncology/Neurology) → escalated  (captcha_detected)
+23:25:26  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+23:25:26  INFO     job_pipeline.auto_apply  auto_apply: Senior Project Manager, Market Research (Remote) @ M3USA  [generic]
+23:25:31  INFO     run_daily  Senior Project Manager, Market Research (Remote) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
