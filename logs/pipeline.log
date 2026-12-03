@@ -4181,3 +4181,46 @@ Process @ SandForce  score=15  → rejected
 23:25:26  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 23:25:26  INFO     job_pipeline.auto_apply  auto_apply: Senior Project Manager, Market Research (Remote) @ M3USA  [generic]
 23:25:31  INFO     run_daily  Senior Project Manager, Market Research (Remote) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+04:31:42  INFO     run_daily  === DISCOVERY ===
+04:31:43  INFO     job_pipeline.discovery  RemoteOK: 3 matching
+04:31:43  INFO     job_pipeline.discovery  Jobicy: 1 matching
+04:31:44  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+04:31:44  INFO     job_pipeline.discovery  WeWorkRemotely: 4 matching
+04:31:44  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+04:31:45  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+04:31:45  INFO     job_pipeline.discovery  Himalayas: 0 matching
+04:31:45  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+04:32:00  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+04:32:00  INFO     job_pipeline.discovery  Total unique jobs across all sources: 8
+04:32:00  INFO     run_daily  Discovered 8 total, 6 new
+04:32:00  INFO     run_daily  === SCORING ===
+04:32:07  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:07  INFO     run_daily  ✓ 8am: Enablement Program Manager - Learning Strategy, Design & Effectiveness @ Unknown  score=72  → approved
+04:32:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:11  INFO     run_daily  ✓ Commence: Project Coordinator @ Unknown  score=58  → approved
+04:32:16  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:16  INFO     run_daily  ✗ Upstart: Senior Engineering Manager - Machine Learning Data Enablement @ Unknown  score=28  → rejected
+04:32:20  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:20  INFO     run_daily  ✗ Pinterest: Sr. Manager, Machine Learning Engineering-Applied Research @ Unknown  score=15  → rejected
+04:32:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:24  INFO     run_daily  ✓ Senior Program Manager - Fare Payment Modernization @ Masabi  score=58  → approved
+04:32:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:29  INFO     run_daily  ✓ Customer Support Specialist (Bilingual/Spanish) @ Super Dispatch  score=42  → approved
+04:32:29  INFO     run_daily  === AUTO-APPLY ===
+04:32:29  INFO     run_daily  4 job(s) to attempt
+04:32:33  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:33  INFO     job_pipeline.auto_apply  auto_apply: 8am: Enablement Program Manager - Learning Strategy, Design & Effectiveness @ Unknown  [generic]
+04:32:38  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+04:32:38  INFO     run_daily  8am: Enablement Program Manager - Learning Strategy, Design & Effectiveness → escalated  (captcha_detected)
+04:32:44  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:44  INFO     job_pipeline.auto_apply  auto_apply: Commence: Project Coordinator @ Unknown  [generic]
+04:32:47  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+04:32:47  INFO     run_daily  Commence: Project Coordinator → escalated  (captcha_detected)
+04:32:54  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:32:54  INFO     job_pipeline.auto_apply  auto_apply: Senior Program Manager - Fare Payment Modernization @ Masabi  [generic]
+04:33:00  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+04:33:01  INFO     job_pipeline.auto_apply  ✓ CV attached
+04:33:02  INFO     run_daily  Senior Program Manager - Fare Payment Modernization → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+04:33:09  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+04:33:09  INFO     job_pipeline.auto_apply  auto_apply: Customer Support Specialist (Bilingual/Spanish) @ Super Dispatch  [generic]
+04:33:13  INFO     run_daily  Customer Support Specialist (Bilingual/Spanish) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
