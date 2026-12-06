@@ -4305,3 +4305,63 @@ Process @ SandForce  score=15  → rejected
 13:58:51  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 13:58:51  INFO     job_pipeline.auto_apply  auto_apply: Carrot: IT Support Specialist @ Unknown  [generic]
 13:58:55  INFO     run_daily  Carrot: IT Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+14:07:54  INFO     run_daily  === DISCOVERY ===
+14:07:55  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+14:07:55  INFO     job_pipeline.discovery  Jobicy: 3 matching
+14:07:56  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+14:07:56  INFO     job_pipeline.discovery  WeWorkRemotely: 8 matching
+14:07:57  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+14:07:57  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+14:07:57  INFO     job_pipeline.discovery  Himalayas: 0 matching
+14:07:57  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+14:08:12  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+14:08:12  INFO     job_pipeline.discovery  Total unique jobs across all sources: 14
+14:08:14  INFO     run_daily  Discovered 14 total, 12 new
+14:08:14  INFO     run_daily  === SCORING ===
+14:08:19  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:19  INFO     run_daily  ✗ Ping Identity: Staff Software Engineer, Machine Learning @ Unknown  score=15  → rejected
+14:08:23  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:23  INFO     run_daily  ✗ Tailscale: Product Designer, Docs & Learning @ Unknown  score=28  → rejected
+14:08:27  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:27  INFO     run_daily  ✗ Tailscale: Product Designer, Docs & Learning @ Unknown  score=28  → rejected
+14:08:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:31  INFO     run_daily  ✓ Pinterest: Sr. Technical Program Manager, Ads Delivery Infrastructure @ Unknown  score=42  → approved
+14:08:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:36  INFO     run_daily  ✗ Anthropic: Research Engineer, Machine Learning (RL Velocity) @ Unknown  score=15  → rejected
+14:08:40  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:40  INFO     run_daily  ✗ Affirm: Machine Learning Engineer II (ROA + LTV ML) @ Unknown  score=15  → rejected
+14:08:45  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:45  INFO     run_daily  ✗ Turner & Townsend: Technical Project Manager - Network and Infra @ Unknown  score=32  → rejected
+14:08:51  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:51  INFO     run_daily  ✓ Arabic speaking Project Manager, Production @ LILT (Production)  score=62  → approved
+14:08:55  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:55  INFO     run_daily  ✓ Content Developer @ CentralReach  score=42  → approved
+14:08:59  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:08:59  INFO     run_daily  ✗ Senior Machine Learning Engineer @ Cresta  score=18  → rejected
+14:09:04  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:04  INFO     run_daily  ✓ Project Manager @ Alimentiv  score=42  → approved
+14:09:10  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:10  INFO     run_daily  ✓ Technical Project Manager (Agile Delivery) @ Urrly  score=62  → approved
+14:09:10  INFO     run_daily  === AUTO-APPLY ===
+14:09:10  INFO     run_daily  5 job(s) to attempt
+14:09:13  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:13  INFO     job_pipeline.auto_apply  auto_apply: Arabic speaking Project Manager, Production @ LILT (Production)  [generic]
+14:09:20  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply Now")
+14:09:21  INFO     run_daily  Arabic speaking Project Manager, Production → escalated  (fill_rate_too_low (1/6 = 17% < 40%))
+14:09:28  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:28  INFO     job_pipeline.auto_apply  auto_apply: Technical Project Manager (Agile Delivery) @ Urrly  [generic]
+14:09:32  INFO     run_daily  Technical Project Manager (Agile Delivery) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+14:09:39  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:39  INFO     job_pipeline.auto_apply  auto_apply: Pinterest: Sr. Technical Program Manager, Ads Delivery Infrastructure @ Unknown  [generic]
+14:09:42  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+14:09:42  INFO     run_daily  Pinterest: Sr. Technical Program Manager, Ads Delivery Infrastructure → escalated  (captcha_detected)
+14:09:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:09:49  INFO     job_pipeline.auto_apply  auto_apply: Content Developer @ CentralReach  [generic]
+14:09:56  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+14:09:56  INFO     job_pipeline.auto_apply  ✓ CV attached
+14:09:57  INFO     run_daily  Content Developer → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+14:10:04  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+14:10:04  INFO     job_pipeline.auto_apply  auto_apply: Project Manager @ Alimentiv  [generic]
+14:10:10  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+14:10:11  INFO     job_pipeline.auto_apply  ✓ CV attached
+14:10:12  INFO     run_daily  Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
