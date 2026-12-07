@@ -4365,3 +4365,43 @@ Process @ SandForce  score=15  → rejected
 14:10:10  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 14:10:11  INFO     job_pipeline.auto_apply  ✓ CV attached
 14:10:12  INFO     run_daily  Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:35:07  INFO     run_daily  === DISCOVERY ===
+16:35:07  INFO     job_pipeline.discovery  RemoteOK: 3 matching
+16:35:08  INFO     job_pipeline.discovery  Jobicy: 1 matching
+16:35:09  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+16:35:10  INFO     job_pipeline.discovery  WeWorkRemotely: 9 matching
+16:35:10  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+16:35:10  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+16:35:10  INFO     job_pipeline.discovery  Himalayas: 0 matching
+16:35:11  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+16:35:26  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+16:35:26  INFO     job_pipeline.discovery  Total unique jobs across all sources: 12
+16:35:26  INFO     run_daily  Discovered 12 total, 7 new
+16:35:26  INFO     run_daily  === SCORING ===
+16:35:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:31  INFO     run_daily  ✗ Affirm: Manager, Machine Learning Engineering @ Unknown  score=18  → rejected
+16:35:34  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:35  INFO     run_daily  ✗ Pinterest: Staff Machine Learning Engineer, Ads Lightweight Ranking @ Unknown  score=15  → rejected
+16:35:39  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:39  INFO     run_daily  ✗ Pinterest: Staff Machine Learning Engineer, Content Understanding @ Unknown  score=15  → rejected
+16:35:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:43  INFO     run_daily  ✓ Intermedia: Project Manager - AI Launch Manager @ Unknown  score=62  → approved
+16:35:47  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:47  INFO     run_daily  ✓ Manager, Product Training and Quality - @ Inizio Medical  score=62  → approved
+16:35:52  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:52  INFO     run_daily  ✓ Senior Staff Technical Program Manager, Observability @ Cribl  score=38  → approved
+16:35:56  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:35:56  INFO     run_daily  ✓ Senior Power Delivery Project Manager @ AECOM  score=42  → approved
+16:35:56  INFO     run_daily  === AUTO-APPLY ===
+16:35:56  INFO     run_daily  3 job(s) to attempt
+16:36:00  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:36:00  INFO     job_pipeline.auto_apply  auto_apply: Intermedia: Project Manager - AI Launch Manager @ Unknown  [generic]
+16:36:05  INFO     run_daily  Intermedia: Project Manager - AI Launch Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:36:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:36:11  INFO     job_pipeline.auto_apply  auto_apply: Manager, Product Training and Quality - @ Inizio Medical  [generic]
+16:36:18  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+16:36:18  INFO     job_pipeline.auto_apply  ✓ CV attached
+16:36:19  INFO     run_daily  Manager, Product Training and Quality - → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:36:26  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:36:26  INFO     job_pipeline.auto_apply  auto_apply: Senior Power Delivery Project Manager @ AECOM  [generic]
+16:36:30  INFO     run_daily  Senior Power Delivery Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
