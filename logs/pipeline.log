@@ -4405,3 +4405,61 @@ Process @ SandForce  score=15  → rejected
 16:36:26  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 16:36:26  INFO     job_pipeline.auto_apply  auto_apply: Senior Power Delivery Project Manager @ AECOM  [generic]
 16:36:30  INFO     run_daily  Senior Power Delivery Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:22:40  INFO     run_daily  === DISCOVERY ===
+16:22:40  INFO     job_pipeline.discovery  RemoteOK: 3 matching
+16:22:41  INFO     job_pipeline.discovery  Jobicy: 3 matching
+16:22:41  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+16:22:42  INFO     job_pipeline.discovery  WeWorkRemotely: 8 matching
+16:22:42  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+16:22:42  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+16:22:42  INFO     job_pipeline.discovery  Himalayas: 0 matching
+16:22:42  WARNING  job_pipeline.discovery  Jobspresso fetch failed: 403 Client Error: Forbidden for url: https://jobspresso.co/remote-work/feed/
+16:22:57  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+16:22:57  INFO     job_pipeline.discovery  Total unique jobs across all sources: 14
+16:22:57  INFO     run_daily  Discovered 14 total, 10 new
+16:22:57  INFO     run_daily  === SCORING ===
+16:23:02  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:02  INFO     run_daily  ✗ Affirm: Manager, Machine Learning Engineering, Checkout @ Unknown  score=15  → rejected
+16:23:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:06  INFO     run_daily  ✗ Reddit: Senior Machine Learning Engineer, Ads Forecasting & Scenarios @ Unknown  score=12  → rejected
+16:23:10  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:10  INFO     run_daily  ✗ Reddit: Senior Machine Learning Engineer, Ads ML Efficiency @ Unknown  score=12  → rejected
+16:23:14  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:14  INFO     run_daily  ✓ Netrix Global: Project Manager @ Unknown  score=62  → approved
+16:23:19  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:19  INFO     run_daily  ✓ AECOM: Project Manager –Transmission & Distribution (Remote) @ Unknown  score=48  → approved
+16:23:25  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:25  INFO     run_daily  ✓ Business Analyst @ Ideasoft  score=58  → approved
+16:23:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:29  INFO     run_daily  ✓ Customer Experience Manager (Education Adoption & Engagement) @ Everway  score=52  → approved
+16:23:33  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:33  INFO     run_daily  ✗ Payment Program Manager – Card Issuing (m/f/d) @ Pliant  score=32  → rejected
+16:23:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:38  INFO     run_daily  ✓ GTM Enablement Program Manager @ 1mind  score=58  → approved
+16:23:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:43  INFO     run_daily  ✓ Project Manager, Curriculum Adoption @ CommonLit  score=62  → approved
+16:23:43  INFO     run_daily  === AUTO-APPLY ===
+16:23:43  INFO     run_daily  6 job(s) to attempt
+16:23:47  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:47  INFO     job_pipeline.auto_apply  auto_apply: Netrix Global: Project Manager @ Unknown  [generic]
+16:23:53  INFO     run_daily  Netrix Global: Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:23:59  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:23:59  INFO     job_pipeline.auto_apply  auto_apply: Project Manager, Curriculum Adoption @ CommonLit  [generic]
+16:24:04  INFO     run_daily  Project Manager, Curriculum Adoption → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:24:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:24:11  INFO     job_pipeline.auto_apply  auto_apply: Business Analyst @ Ideasoft  [generic]
+16:24:17  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply Now")
+16:24:18  INFO     run_daily  Business Analyst → escalated  (fill_rate_too_low (1/6 = 17% < 40%))
+16:24:25  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:24:25  INFO     job_pipeline.auto_apply  auto_apply: GTM Enablement Program Manager @ 1mind  [generic]
+16:24:31  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+16:24:32  INFO     job_pipeline.auto_apply  ✓ CV attached
+16:24:32  INFO     run_daily  GTM Enablement Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:24:39  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:24:39  INFO     job_pipeline.auto_apply  auto_apply: Customer Experience Manager (Education Adoption & Engagement) @ Everway  [generic]
+16:24:45  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+16:24:45  INFO     job_pipeline.auto_apply  ✓ CV attached
+16:24:46  INFO     run_daily  Customer Experience Manager (Education Adoption & Engagement) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+16:24:52  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+16:24:52  INFO     job_pipeline.auto_apply  auto_apply: AECOM: Project Manager –Transmission & Distribution (Remote) @ Unknown  [generic]
+16:24:56  INFO     run_daily  AECOM: Project Manager –Transmission & Distribution (Remote) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
