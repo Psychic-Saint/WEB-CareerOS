@@ -4547,3 +4547,29 @@ Process @ SandForce  score=15  → rejected
 18:42:17  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 18:42:17  INFO     job_pipeline.auto_apply  auto_apply: Senior Program Manager, Enterprise Technology & AI @ GitLab  [generic]
 18:42:21  INFO     run_daily  Senior Program Manager, Enterprise Technology & AI → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+20:31:00  INFO     run_daily  === DISCOVERY ===
+20:31:00  INFO     job_pipeline.discovery  RemoteOK: 3 matching
+20:31:01  INFO     job_pipeline.discovery  Jobicy: 1 matching
+20:31:01  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+20:31:02  INFO     job_pipeline.discovery  WeWorkRemotely: 4 matching
+20:31:02  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+20:31:03  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+20:31:03  INFO     job_pipeline.discovery  Himalayas: 0 matching
+20:31:03  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+20:31:18  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+20:31:18  INFO     job_pipeline.discovery  Total unique jobs across all sources: 8
+20:31:19  INFO     run_daily  Discovered 8 total, 3 new
+20:31:19  INFO     run_daily  === SCORING ===
+20:31:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+20:31:24  INFO     run_daily  ✗ Spotter: Driver Support Specialist @ Unknown  score=28  → rejected
+20:31:28  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+20:31:28  INFO     run_daily  ✗ Dropbox: Senior Program Manager, Talent Acquisition Strategy @ Unknown  score=32  → rejected
+20:31:33  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+20:31:33  INFO     run_daily  ✓ Tech Support Specialist @ Palmetto Clean Technology  score=58  → approved
+20:31:33  INFO     run_daily  === AUTO-APPLY ===
+20:31:33  INFO     run_daily  1 job(s) to attempt
+20:31:37  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+20:31:37  INFO     job_pipeline.auto_apply  auto_apply: Tech Support Specialist @ Palmetto Clean Technology  [generic]
+20:31:46  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+20:31:46  INFO     job_pipeline.auto_apply  ✓ CV attached
+20:31:47  INFO     run_daily  Tech Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
