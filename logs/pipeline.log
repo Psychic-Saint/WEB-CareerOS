@@ -4640,3 +4640,32 @@ Process @ SandForce  score=15  → rejected
 20:21:44  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 20:21:45  INFO     job_pipeline.auto_apply  ✓ CV attached
 20:21:46  INFO     run_daily  Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+19:40:43  INFO     run_daily  === DISCOVERY ===
+19:40:44  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+19:40:44  INFO     job_pipeline.discovery  Jobicy: 2 matching
+19:40:45  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+19:40:45  INFO     job_pipeline.discovery  WeWorkRemotely: 0 matching
+19:40:45  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+19:40:45  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+19:40:45  INFO     job_pipeline.discovery  Himalayas: 0 matching
+19:40:45  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+19:41:01  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+19:41:01  INFO     job_pipeline.discovery  Total unique jobs across all sources: 4
+19:41:01  INFO     run_daily  Discovered 4 total, 4 new
+19:41:01  INFO     run_daily  === SCORING ===
+19:41:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:06  INFO     run_daily  ✗ Senior Software Engineer - Machine Learning (Remote US) @ Legion Intelligence  score=18  → rejected
+19:41:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:11  INFO     run_daily  ✓ Technical Program Manager - Embedded Software @ EnCharge AI  score=38  → approved
+19:41:16  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:16  INFO     run_daily  ✓ Member Support Specialist @ Lyra Health  score=52  → approved
+19:41:21  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:21  INFO     run_daily  ✓ Project Manager, Commercialization @ Lyra Health  score=72  → approved
+19:41:22  INFO     run_daily  === AUTO-APPLY ===
+19:41:22  INFO     run_daily  2 job(s) to attempt
+19:41:26  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:26  INFO     job_pipeline.auto_apply  auto_apply: Project Manager, Commercialization @ Lyra Health  [generic]
+19:41:30  INFO     run_daily  Project Manager, Commercialization → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+19:41:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+19:41:36  INFO     job_pipeline.auto_apply  auto_apply: Member Support Specialist @ Lyra Health  [generic]
+19:41:40  INFO     run_daily  Member Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
