@@ -4669,3 +4669,33 @@ Process @ SandForce  score=15  → rejected
 19:41:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 19:41:36  INFO     job_pipeline.auto_apply  auto_apply: Member Support Specialist @ Lyra Health  [generic]
 19:41:40  INFO     run_daily  Member Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+21:55:14  INFO     run_daily  === DISCOVERY ===
+21:55:15  INFO     job_pipeline.discovery  RemoteOK: 1 matching
+21:55:15  INFO     job_pipeline.discovery  Jobicy: 2 matching
+21:55:16  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+21:55:16  INFO     job_pipeline.discovery  WeWorkRemotely: 2 matching
+21:55:16  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+21:55:16  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+21:55:16  INFO     job_pipeline.discovery  Himalayas: 0 matching
+21:55:16  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+21:55:31  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+21:55:31  INFO     job_pipeline.discovery  Total unique jobs across all sources: 5
+21:55:31  INFO     run_daily  Discovered 5 total, 3 new
+21:55:31  INFO     run_daily  === SCORING ===
+21:55:37  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+21:55:38  INFO     run_daily  ✓ Rootstock Software: Project Manager @ Unknown  score=62  → approved
+21:55:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+21:55:43  INFO     run_daily  ✓ Senior Project Manager - Zscaler Academy @ Zscaler  score=52  → approved
+21:55:47  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+21:55:47  INFO     run_daily  ✗ Finance & Billing Support Specialist @ Samsara  score=28  → rejected
+21:55:47  INFO     run_daily  === AUTO-APPLY ===
+21:55:47  INFO     run_daily  2 job(s) to attempt
+21:55:51  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+21:55:51  INFO     job_pipeline.auto_apply  auto_apply: Rootstock Software: Project Manager @ Unknown  [generic]
+21:55:55  WARNING  job_pipeline.auto_apply  CAPTCHA detected: iframe[src*="recaptcha"]
+21:55:55  INFO     run_daily  Rootstock Software: Project Manager → escalated  (captcha_detected)
+21:56:02  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+21:56:02  INFO     job_pipeline.auto_apply  auto_apply: Senior Project Manager - Zscaler Academy @ Zscaler  [generic]
+21:56:08  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+21:56:08  INFO     job_pipeline.auto_apply  ✓ CV attached
+21:56:09  INFO     run_daily  Senior Project Manager - Zscaler Academy → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
