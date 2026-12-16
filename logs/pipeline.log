@@ -4699,3 +4699,28 @@ Process @ SandForce  score=15  → rejected
 21:56:08  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 21:56:08  INFO     job_pipeline.auto_apply  ✓ CV attached
 21:56:09  INFO     run_daily  Senior Project Manager - Zscaler Academy → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+00:53:04  INFO     run_daily  === DISCOVERY ===
+00:53:05  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+00:53:05  INFO     job_pipeline.discovery  Jobicy: 0 matching
+00:53:06  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+00:53:06  INFO     job_pipeline.discovery  WeWorkRemotely: 3 matching
+00:53:06  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+00:53:06  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+00:53:06  INFO     job_pipeline.discovery  Himalayas: 0 matching
+00:53:07  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+00:53:22  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+00:53:22  INFO     job_pipeline.discovery  Total unique jobs across all sources: 5
+00:53:22  INFO     run_daily  Discovered 5 total, 2 new
+00:53:22  INFO     run_daily  === SCORING ===
+00:53:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+00:53:29  INFO     run_daily  ✓ SGS: Global Digital Learning Experience Designer @ Unknown  score=62  → approved
+00:53:34  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+00:53:34  INFO     run_daily  ✓ Senior IT Program Manager @ Murmuration  score=62  → approved
+00:53:34  INFO     run_daily  === AUTO-APPLY ===
+00:53:34  INFO     run_daily  2 job(s) to attempt
+00:53:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+00:53:38  INFO     job_pipeline.auto_apply  auto_apply: SGS: Global Digital Learning Experience Designer @ Unknown  [generic]
+00:53:42  INFO     run_daily  SGS: Global Digital Learning Experience Designer → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+00:53:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+00:53:49  INFO     job_pipeline.auto_apply  auto_apply: Senior IT Program Manager @ Murmuration  [generic]
+00:53:53  INFO     run_daily  Senior IT Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
