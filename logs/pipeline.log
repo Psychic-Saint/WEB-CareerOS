@@ -4724,3 +4724,25 @@ Process @ SandForce  score=15  → rejected
 00:53:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 00:53:49  INFO     job_pipeline.auto_apply  auto_apply: Senior IT Program Manager @ Murmuration  [generic]
 00:53:53  INFO     run_daily  Senior IT Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+15:45:18  INFO     run_daily  === DISCOVERY ===
+15:45:18  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+15:45:18  INFO     job_pipeline.discovery  Jobicy: 1 matching
+15:45:19  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+15:45:20  INFO     job_pipeline.discovery  WeWorkRemotely: 1 matching
+15:45:20  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+15:45:20  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+15:45:20  INFO     job_pipeline.discovery  Himalayas: 0 matching
+15:45:20  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+15:45:36  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+15:45:36  INFO     job_pipeline.discovery  Total unique jobs across all sources: 4
+15:45:36  INFO     run_daily  Discovered 4 total, 1 new
+15:45:36  INFO     run_daily  === SCORING ===
+15:45:42  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+15:45:42  INFO     run_daily  ✓ Program Manager @ ICEYE  score=62  → approved
+15:45:42  INFO     run_daily  === AUTO-APPLY ===
+15:45:42  INFO     run_daily  1 job(s) to attempt
+15:45:45  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+15:45:45  INFO     job_pipeline.auto_apply  auto_apply: Program Manager @ ICEYE  [generic]
+15:45:52  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+15:45:52  INFO     job_pipeline.auto_apply  ✓ CV attached
+15:45:53  INFO     run_daily  Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
