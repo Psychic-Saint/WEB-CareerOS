@@ -4791,3 +4791,32 @@ Process @ SandForce  score=15  → rejected
 10:55:40  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 10:55:40  INFO     job_pipeline.auto_apply  auto_apply: Canary Technologies: Senior IT Support Engineer @ Unknown  [generic]
 10:55:44  INFO     run_daily  Canary Technologies: Senior IT Support Engineer → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+10:26:20  INFO     run_daily  === DISCOVERY ===
+10:26:20  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+10:26:21  INFO     job_pipeline.discovery  Jobicy: 2 matching
+10:26:22  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+10:26:22  INFO     job_pipeline.discovery  WeWorkRemotely: 2 matching
+10:26:22  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+10:26:22  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+10:26:22  INFO     job_pipeline.discovery  Himalayas: 0 matching
+10:26:23  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+10:26:38  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+10:26:38  INFO     job_pipeline.discovery  Total unique jobs across all sources: 7
+10:26:38  INFO     run_daily  Discovered 7 total, 4 new
+10:26:38  INFO     run_daily  === SCORING ===
+10:26:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:26:43  INFO     run_daily  ✓ Pinpoint: Customer Support Specialist @ Unknown  score=48  → approved
+10:26:48  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:26:48  INFO     run_daily  ✗ Machine Learning Engineer: Ranking & Personalization @ Constructor  score=22  → rejected
+10:26:52  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:26:52  INFO     run_daily  ✗ Cardiac Group Education Instructor @ Aviary Health  score=32  → rejected
+10:26:57  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:26:57  INFO     run_daily  ✓ Project Manager - Business Strategy (CONTRACT) @ Intermedia  score=72  → approved
+10:26:57  INFO     run_daily  === AUTO-APPLY ===
+10:26:57  INFO     run_daily  2 job(s) to attempt
+10:27:01  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:27:01  INFO     job_pipeline.auto_apply  auto_apply: Project Manager - Business Strategy (CONTRACT) @ Intermedia  [generic]
+10:27:06  INFO     run_daily  Project Manager - Business Strategy (CONTRACT) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+10:27:13  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:27:13  INFO     job_pipeline.auto_apply  auto_apply: Pinpoint: Customer Support Specialist @ Unknown  [generic]
+10:27:17  INFO     run_daily  Pinpoint: Customer Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
