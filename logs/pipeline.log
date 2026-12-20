@@ -4820,3 +4820,35 @@ Process @ SandForce  score=15  → rejected
 10:27:13  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 10:27:13  INFO     job_pipeline.auto_apply  auto_apply: Pinpoint: Customer Support Specialist @ Unknown  [generic]
 10:27:17  INFO     run_daily  Pinpoint: Customer Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+10:32:25  INFO     run_daily  === DISCOVERY ===
+10:32:25  INFO     job_pipeline.discovery  RemoteOK: 2 matching
+10:32:25  INFO     job_pipeline.discovery  Jobicy: 1 matching
+10:32:26  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+10:32:27  INFO     job_pipeline.discovery  WeWorkRemotely: 3 matching
+10:32:27  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+10:32:27  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+10:32:27  INFO     job_pipeline.discovery  Himalayas: 0 matching
+10:32:27  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+10:32:43  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+10:32:43  INFO     job_pipeline.discovery  Total unique jobs across all sources: 7
+10:32:43  INFO     run_daily  Discovered 7 total, 4 new
+10:32:43  INFO     run_daily  === SCORING ===
+10:32:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:32:49  INFO     run_daily  ✓ The Nielsen Company: IT Support Specialist II @ Unknown  score=52  → approved
+10:32:55  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:32:55  INFO     run_daily  ✓ Senior Professional Services Project Manager (EMEA) @ gitlab  score=52  → approved
+10:33:00  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:33:00  INFO     run_daily  ✗ Senior Content Manager (United States) @ Filigran  score=28  → rejected
+10:33:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:33:06  INFO     run_daily  ✓ Project Coordinator @ VergeSense  score=48  → approved
+10:33:06  INFO     run_daily  === AUTO-APPLY ===
+10:33:06  INFO     run_daily  3 job(s) to attempt
+10:33:09  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:33:09  INFO     job_pipeline.auto_apply  auto_apply: The Nielsen Company: IT Support Specialist II @ Unknown  [generic]
+10:33:13  INFO     run_daily  The Nielsen Company: IT Support Specialist II → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+10:33:20  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:33:20  INFO     job_pipeline.auto_apply  auto_apply: Senior Professional Services Project Manager (EMEA) @ gitlab  [generic]
+10:33:24  INFO     run_daily  Senior Professional Services Project Manager (EMEA) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+10:33:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+10:33:31  INFO     job_pipeline.auto_apply  auto_apply: Project Coordinator @ VergeSense  [generic]
+10:33:35  INFO     run_daily  Project Coordinator → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
