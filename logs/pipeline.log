@@ -4852,3 +4852,22 @@ Process @ SandForce  score=15  → rejected
 10:33:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 10:33:31  INFO     job_pipeline.auto_apply  auto_apply: Project Coordinator @ VergeSense  [generic]
 10:33:35  INFO     run_daily  Project Coordinator → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:32:01  INFO     run_daily  === DISCOVERY ===
+12:32:02  INFO     job_pipeline.discovery  RemoteOK: 4 matching
+12:32:02  INFO     job_pipeline.discovery  Jobicy: 0 matching
+12:32:03  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+12:32:03  INFO     job_pipeline.discovery  WeWorkRemotely: 1 matching
+12:32:03  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+12:32:03  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+12:32:03  INFO     job_pipeline.discovery  Himalayas: 0 matching
+12:32:03  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+12:32:18  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+12:32:18  INFO     job_pipeline.discovery  Total unique jobs across all sources: 5
+12:32:18  INFO     run_daily  Discovered 5 total, 2 new
+12:32:18  INFO     run_daily  === SCORING ===
+12:32:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:32:24  INFO     run_daily  ✗ Global Business Process Outsourcing (BPO) Program Manager @ Zoom  score=25  → rejected
+12:32:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:32:29  INFO     run_daily  ✗ Senior Technical Project Manager, Datacenter @ NVIDIA  score=28  → rejected
+12:32:29  INFO     run_daily  === AUTO-APPLY ===
+12:32:29  INFO     run_daily  No approved jobs ready
