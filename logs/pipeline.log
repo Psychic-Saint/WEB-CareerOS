@@ -4871,3 +4871,61 @@ Process @ SandForce  score=15  → rejected
 12:32:29  INFO     run_daily  ✗ Senior Technical Project Manager, Datacenter @ NVIDIA  score=28  → rejected
 12:32:29  INFO     run_daily  === AUTO-APPLY ===
 12:32:29  INFO     run_daily  No approved jobs ready
+12:22:14  INFO     run_daily  === DISCOVERY ===
+12:22:15  INFO     job_pipeline.discovery  RemoteOK: 5 matching
+12:22:15  INFO     job_pipeline.discovery  Jobicy: 7 matching
+12:22:15  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+12:22:15  INFO     job_pipeline.discovery  WeWorkRemotely: 3 matching
+12:22:16  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+12:22:16  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+12:22:16  INFO     job_pipeline.discovery  Himalayas: 0 matching
+12:22:16  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+12:22:31  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+12:22:31  INFO     job_pipeline.discovery  Total unique jobs across all sources: 15
+12:22:31  INFO     run_daily  Discovered 15 total, 10 new
+12:22:31  INFO     run_daily  === SCORING ===
+12:22:37  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:37  INFO     run_daily  ✓ Wilson Language Training: Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position) @ Unknown  score=42  → approved
+12:22:41  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:41  INFO     run_daily  ✗ Reddit: Staff Machine Learning Engineer, Ads @ Unknown  score=15  → rejected
+12:22:46  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:46  INFO     run_daily  ✓ Technical Program Manager @ Domino Data Lab  score=42  → approved
+12:22:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:49  INFO     run_daily  ✗ Engineering Manager, Machine Learning – LiDAR Perception @ Torc Robotics  score=18  → rejected
+12:22:53  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:53  INFO     run_daily  ✗ Principal Machine Learning Engineer, Data Mining @ Motional  score=15  → rejected
+12:22:58  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:22:58  INFO     run_daily  ✓ Senior Technical Program Manager @ Astronomer  score=42  → approved
+12:23:02  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:02  INFO     run_daily  ✗ Senior Machine Learning Engineer, Pricing & Customization @ Hopper  score=18  → rejected
+12:23:07  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:07  INFO     run_daily  ✓ Sales Business Analyst @ Cision  score=52  → approved
+12:23:12  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:12  INFO     run_daily  ✓ Instructional Designer, OSINT Training – TRM Academy @ TRM Labs  score=52  → approved
+12:23:17  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:17  INFO     run_daily  ✗ Sr. Machine Learning Scientist (R14403) @ Oportun  score=18  → rejected
+12:23:17  INFO     run_daily  === AUTO-APPLY ===
+12:23:17  INFO     run_daily  5 job(s) to attempt
+12:23:21  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:21  INFO     job_pipeline.auto_apply  auto_apply: Sales Business Analyst @ Cision  [generic]
+12:23:27  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:23:28  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:23:29  INFO     run_daily  Sales Business Analyst → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:23:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:36  INFO     job_pipeline.auto_apply  auto_apply: Instructional Designer, OSINT Training – TRM Academy @ TRM Labs  [generic]
+12:23:42  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:23:43  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:23:43  INFO     run_daily  Instructional Designer, OSINT Training – TRM Academy → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:23:49  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:23:49  INFO     job_pipeline.auto_apply  auto_apply: Wilson Language Training: Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position) @ Unknown  [generic]
+12:23:54  INFO     run_daily  Wilson Language Training: Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:24:01  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:24:01  INFO     job_pipeline.auto_apply  auto_apply: Technical Program Manager @ Domino Data Lab  [generic]
+12:24:07  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:24:08  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:24:09  INFO     run_daily  Technical Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:24:15  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:24:15  INFO     job_pipeline.auto_apply  auto_apply: Senior Technical Program Manager @ Astronomer  [generic]
+12:24:21  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:24:22  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:24:23  INFO     run_daily  Senior Technical Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
