@@ -4953,3 +4953,60 @@ Process @ SandForce  score=15  → rejected
 11:58:18  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 11:58:18  INFO     job_pipeline.auto_apply  ✓ CV attached
 11:58:20  INFO     run_daily  Senior Project Manager, IT → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:03:39  INFO     run_daily  === DISCOVERY ===
+12:03:40  INFO     job_pipeline.discovery  RemoteOK: 4 matching
+12:03:40  INFO     job_pipeline.discovery  Jobicy: 4 matching
+12:03:41  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+12:03:41  INFO     job_pipeline.discovery  WeWorkRemotely: 5 matching
+12:03:41  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+12:03:41  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+12:03:41  INFO     job_pipeline.discovery  Himalayas: 0 matching
+12:03:41  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+12:03:56  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+12:03:56  INFO     job_pipeline.discovery  Total unique jobs across all sources: 14
+12:03:56  INFO     run_daily  Discovered 14 total, 8 new
+12:03:56  INFO     run_daily  === SCORING ===
+12:04:02  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:02  INFO     run_daily  ✗ Snowflake: Principal Program Manager - Migrations @ Unknown  score=32  → rejected
+12:04:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:06  INFO     run_daily  ✓ Fiserv: CashFlow Central Program Manager @ Unknown  score=58  → approved
+12:04:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:11  INFO     run_daily  ✗ Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior @ Imnoo AG  score=18  → rejected
+12:04:14  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:14  INFO     run_daily  ✓ Program Manager @ Neuron7.ai  score=42  → approved
+12:04:19  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:19  INFO     run_daily  ✓ Sr. Project Manager (West) @ Kontakt.io  score=52  → approved
+12:04:23  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:23  INFO     run_daily  ✓ Sr. Project Manager (NY/NJ/CT) @ Kontakt.io  score=52  → approved
+12:04:27  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:27  INFO     run_daily  ✓ Sr. Project Manager (Midwest) @ Kontakt.io  score=52  → approved
+12:04:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:31  INFO     run_daily  ✓ Senior Project Manager @ Think Ahead  score=58  → approved
+12:04:31  INFO     run_daily  === AUTO-APPLY ===
+12:04:31  INFO     run_daily  6 job(s) to attempt
+12:04:35  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:35  INFO     job_pipeline.auto_apply  auto_apply: Fiserv: CashFlow Central Program Manager @ Unknown  [generic]
+12:04:39  INFO     run_daily  Fiserv: CashFlow Central Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:04:45  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:45  INFO     job_pipeline.auto_apply  auto_apply: Senior Project Manager @ Think Ahead  [generic]
+12:04:49  INFO     run_daily  Senior Project Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:04:55  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:04:55  INFO     job_pipeline.auto_apply  auto_apply: Sr. Project Manager (West) @ Kontakt.io  [generic]
+12:05:02  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:05:02  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:05:03  INFO     run_daily  Sr. Project Manager (West) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:05:10  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:05:10  INFO     job_pipeline.auto_apply  auto_apply: Sr. Project Manager (NY/NJ/CT) @ Kontakt.io  [generic]
+12:05:16  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:05:17  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:05:18  INFO     run_daily  Sr. Project Manager (NY/NJ/CT) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:05:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:05:24  INFO     job_pipeline.auto_apply  auto_apply: Sr. Project Manager (Midwest) @ Kontakt.io  [generic]
+12:05:31  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:05:31  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:05:32  INFO     run_daily  Sr. Project Manager (Midwest) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:05:39  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:05:39  INFO     job_pipeline.auto_apply  auto_apply: Program Manager @ Neuron7.ai  [generic]
+12:05:45  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:05:45  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:05:46  INFO     run_daily  Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
