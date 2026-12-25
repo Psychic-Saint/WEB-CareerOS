@@ -5010,3 +5010,50 @@ Process @ SandForce  score=15  → rejected
 12:05:45  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 12:05:45  INFO     job_pipeline.auto_apply  ✓ CV attached
 12:05:46  INFO     run_daily  Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:54:35  INFO     run_daily  === DISCOVERY ===
+11:54:35  INFO     job_pipeline.discovery  RemoteOK: 5 matching
+11:54:35  INFO     job_pipeline.discovery  Jobicy: 2 matching
+11:54:36  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+11:54:36  INFO     job_pipeline.discovery  WeWorkRemotely: 7 matching
+11:54:36  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+11:54:36  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+11:54:36  INFO     job_pipeline.discovery  Himalayas: 0 matching
+11:54:36  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+11:54:51  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+11:54:51  INFO     job_pipeline.discovery  Total unique jobs across all sources: 14
+11:54:51  INFO     run_daily  Discovered 14 total, 8 new
+11:54:51  INFO     run_daily  === SCORING ===
+11:54:57  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:54:57  INFO     run_daily  ✗ Reddit: Senior Machine Learning Platform Engineer @ Unknown  score=15  → rejected
+11:55:01  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:01  INFO     run_daily  ✗ Reddit: Machine Learning Platform Engineer @ Unknown  score=18  → rejected
+11:55:06  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:06  INFO     run_daily  ✓ Business Analyst/Scrum Master @ MKS2 Technologies  score=62  → approved
+11:55:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:11  INFO     run_daily  ✓ Manager, Training and Enablement @ Cloudbeds  score=62  → approved
+11:55:16  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:16  INFO     run_daily  ✓ Information Technology Services Support Specialist @ PetVet Care Centers  score=58  → approved
+11:55:20  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:20  INFO     run_daily  ✗ Associate Technical Program Manager @ BrowserStack  score=32  → rejected
+11:55:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:24  INFO     run_daily  ✗ Senior Incident Response Technical Program Manager @ NVIDIA  score=28  → rejected
+11:55:29  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:29  INFO     run_daily  ✓ Program Manager, Shop Builder @ Xsolla  score=72  → approved
+11:55:29  INFO     run_daily  === AUTO-APPLY ===
+11:55:29  INFO     run_daily  4 job(s) to attempt
+11:55:32  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:32  INFO     job_pipeline.auto_apply  auto_apply: Program Manager, Shop Builder @ Xsolla  [generic]
+11:55:37  INFO     run_daily  Program Manager, Shop Builder → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:55:43  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:43  INFO     job_pipeline.auto_apply  auto_apply: Business Analyst/Scrum Master @ MKS2 Technologies  [generic]
+11:55:49  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+11:55:50  INFO     job_pipeline.auto_apply  ✓ CV attached
+11:55:51  INFO     run_daily  Business Analyst/Scrum Master → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:55:57  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:55:57  INFO     job_pipeline.auto_apply  auto_apply: Manager, Training and Enablement @ Cloudbeds  [generic]
+11:56:04  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+11:56:04  INFO     job_pipeline.auto_apply  ✓ CV attached
+11:56:05  INFO     run_daily  Manager, Training and Enablement → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:56:13  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:56:13  INFO     job_pipeline.auto_apply  auto_apply: Information Technology Services Support Specialist @ PetVet Care Centers  [generic]
+11:56:17  INFO     run_daily  Information Technology Services Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
