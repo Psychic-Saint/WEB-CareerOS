@@ -5087,3 +5087,48 @@ Process @ SandForce  score=15  → rejected
 11:25:25  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 11:25:26  INFO     job_pipeline.auto_apply  ✓ CV attached
 11:25:27  INFO     run_daily  Program Manager, Finance – Order-to-Cash Escalations → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:33:05  INFO     run_daily  === DISCOVERY ===
+11:33:05  INFO     job_pipeline.discovery  RemoteOK: 8 matching
+11:33:05  INFO     job_pipeline.discovery  Jobicy: 3 matching
+11:33:06  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+11:33:06  INFO     job_pipeline.discovery  WeWorkRemotely: 7 matching
+11:33:06  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+11:33:06  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+11:33:06  INFO     job_pipeline.discovery  Himalayas: 0 matching
+11:33:06  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+11:33:21  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+11:33:21  INFO     job_pipeline.discovery  Total unique jobs across all sources: 19
+11:33:21  INFO     run_daily  Discovered 19 total, 7 new
+11:33:21  INFO     run_daily  === SCORING ===
+11:33:28  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:28  INFO     run_daily  ✗ Senior Project Manager (Intralogistics and Robotics) @ Nomagic  score=32  → rejected
+11:33:31  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:31  INFO     run_daily  ✗ Senior Clinical Project Manager @ Precision Medicine Group  score=28  → rejected
+11:33:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:36  INFO     run_daily  ✓ Director, Monitoring, Evaluation, Accountability, and Learning - 2025948 @ World Relief  score=52  → approved
+11:33:40  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:40  INFO     run_daily  ✓ Senior Technical Program Manager @ Armada  score=42  → approved
+11:33:46  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:46  INFO     run_daily  ✓ Program Manager, Customer Data & AI Enablement @ Thomson Reuters  score=42  → approved
+11:33:50  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:50  INFO     run_daily  ✗ Staff Machine Learning Scientist (R14406) @ Oportun  score=18  → rejected
+11:33:56  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:56  INFO     run_daily  ✓ Professional Services Associate Project Manager (Remote) @ CrowdStrike  score=72  → approved
+11:33:56  INFO     run_daily  === AUTO-APPLY ===
+11:33:56  INFO     run_daily  4 job(s) to attempt
+11:33:59  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:33:59  INFO     job_pipeline.auto_apply  auto_apply: Professional Services Associate Project Manager (Remote) @ CrowdStrike  [generic]
+11:34:04  INFO     run_daily  Professional Services Associate Project Manager (Remote) → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:34:10  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:34:10  INFO     job_pipeline.auto_apply  auto_apply: Director, Monitoring, Evaluation, Accountability, and Learning - 2025948 @ World Relief  [generic]
+11:34:16  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+11:34:17  INFO     job_pipeline.auto_apply  ✓ CV attached
+11:34:18  INFO     run_daily  Director, Monitoring, Evaluation, Accountability, and Learning - 2025948 → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:34:24  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:34:24  INFO     job_pipeline.auto_apply  auto_apply: Senior Technical Program Manager @ Armada  [generic]
+11:34:30  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+11:34:31  INFO     job_pipeline.auto_apply  ✓ CV attached
+11:34:32  INFO     run_daily  Senior Technical Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+11:34:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+11:34:38  INFO     job_pipeline.auto_apply  auto_apply: Program Manager, Customer Data & AI Enablement @ Thomson Reuters  [generic]
+11:34:43  INFO     run_daily  Program Manager, Customer Data & AI Enablement → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
