@@ -5132,3 +5132,37 @@ Process @ SandForce  score=15  → rejected
 11:34:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 11:34:38  INFO     job_pipeline.auto_apply  auto_apply: Program Manager, Customer Data & AI Enablement @ Thomson Reuters  [generic]
 11:34:43  INFO     run_daily  Program Manager, Customer Data & AI Enablement → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:51:08  INFO     run_daily  === DISCOVERY ===
+13:51:09  INFO     job_pipeline.discovery  RemoteOK: 8 matching
+13:51:09  INFO     job_pipeline.discovery  Jobicy: 2 matching
+13:51:10  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+13:51:10  INFO     job_pipeline.discovery  WeWorkRemotely: 7 matching
+13:51:11  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+13:51:11  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+13:51:11  INFO     job_pipeline.discovery  Himalayas: 0 matching
+13:51:11  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+13:51:26  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+13:51:26  INFO     job_pipeline.discovery  Total unique jobs across all sources: 18
+13:51:26  INFO     run_daily  Discovered 18 total, 3 new
+13:51:26  INFO     run_daily  === SCORING ===
+13:51:32  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:51:32  INFO     run_daily  ✓ 1279 | Technical Project Manager / Technical Lead @ Intetics 2  score=52  → approved
+13:51:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:51:36  INFO     run_daily  ✓ Support Specialist - Tier 1 - US Remote @ PerfectServe  score=42  → approved
+13:51:41  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:51:41  INFO     run_daily  ✓ Staff Technical Program Manager @ AlphaSense  score=42  → approved
+13:51:41  INFO     run_daily  === AUTO-APPLY ===
+13:51:41  INFO     run_daily  3 job(s) to attempt
+13:51:45  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:51:45  INFO     job_pipeline.auto_apply  auto_apply: 1279 | Technical Project Manager / Technical Lead @ Intetics 2  [generic]
+13:51:50  INFO     run_daily  1279 | Technical Project Manager / Technical Lead → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:51:57  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:51:57  INFO     job_pipeline.auto_apply  auto_apply: Support Specialist - Tier 1 - US Remote @ PerfectServe  [generic]
+13:52:03  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+13:52:04  INFO     job_pipeline.auto_apply  ✓ CV attached
+13:52:05  INFO     run_daily  Support Specialist - Tier 1 - US Remote → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:52:11  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:52:11  INFO     job_pipeline.auto_apply  auto_apply: Staff Technical Program Manager @ AlphaSense  [generic]
+13:52:18  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+13:52:18  INFO     job_pipeline.auto_apply  ✓ CV attached
+13:52:19  INFO     run_daily  Staff Technical Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
