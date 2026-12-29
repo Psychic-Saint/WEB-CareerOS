@@ -5166,3 +5166,32 @@ Process @ SandForce  score=15  → rejected
 13:52:18  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 13:52:18  INFO     job_pipeline.auto_apply  ✓ CV attached
 13:52:19  INFO     run_daily  Staff Technical Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:15:26  INFO     run_daily  === DISCOVERY ===
+13:15:26  INFO     job_pipeline.discovery  RemoteOK: 7 matching
+13:15:26  INFO     job_pipeline.discovery  Jobicy: 2 matching
+13:15:27  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+13:15:27  INFO     job_pipeline.discovery  WeWorkRemotely: 6 matching
+13:15:28  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+13:15:28  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+13:15:28  INFO     job_pipeline.discovery  Himalayas: 0 matching
+13:15:28  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+13:15:43  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+13:15:43  INFO     job_pipeline.discovery  Total unique jobs across all sources: 15
+13:15:43  INFO     run_daily  Discovered 15 total, 2 new
+13:15:43  INFO     run_daily  === SCORING ===
+13:15:48  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:15:48  INFO     run_daily  ✓ Senior Medical School Admissions Consultant @ Inspira Education  score=42  → approved
+13:15:52  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:15:52  INFO     run_daily  ✓ Senior Order Processing Tech Support Specialist @ LevelUp  score=42  → approved
+13:15:52  INFO     run_daily  === AUTO-APPLY ===
+13:15:52  INFO     run_daily  2 job(s) to attempt
+13:15:56  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:15:56  INFO     job_pipeline.auto_apply  auto_apply: Senior Medical School Admissions Consultant @ Inspira Education  [generic]
+13:16:02  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+13:16:02  INFO     job_pipeline.auto_apply  ✓ CV attached
+13:16:03  INFO     run_daily  Senior Medical School Admissions Consultant → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:16:09  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:16:09  INFO     job_pipeline.auto_apply  auto_apply: Senior Order Processing Tech Support Specialist @ LevelUp  [generic]
+13:16:15  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+13:16:16  INFO     job_pipeline.auto_apply  ✓ CV attached
+13:16:17  INFO     run_daily  Senior Order Processing Tech Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
