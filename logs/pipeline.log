@@ -5195,3 +5195,27 @@ Process @ SandForce  score=15  → rejected
 13:16:15  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 13:16:16  INFO     job_pipeline.auto_apply  ✓ CV attached
 13:16:17  INFO     run_daily  Senior Order Processing Tech Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:29:43  INFO     run_daily  === DISCOVERY ===
+12:29:44  INFO     job_pipeline.discovery  RemoteOK: 7 matching
+12:29:44  INFO     job_pipeline.discovery  Jobicy: 1 matching
+12:29:44  INFO     job_pipeline.discovery  Arbeitnow: 1 matching
+12:29:45  INFO     job_pipeline.discovery  WeWorkRemotely: 4 matching
+12:29:45  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+12:29:45  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+12:29:45  INFO     job_pipeline.discovery  Himalayas: 0 matching
+12:29:45  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+12:30:00  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+12:30:00  INFO     job_pipeline.discovery  Total unique jobs across all sources: 13
+12:30:00  INFO     run_daily  Discovered 13 total, 3 new
+12:30:00  INFO     run_daily  === SCORING ===
+12:30:05  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:30:05  INFO     run_daily  ✗ Proxify AB: Senior Machine Learning Engineer @ Unknown  score=15  → rejected
+12:30:10  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:30:10  INFO     run_daily  ✓ Project Manager (Contractor, part-time) - French-speaking @ P1 Security  score=62  → approved
+12:30:14  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:30:14  INFO     run_daily  ✗ Senior Data Center Construction Project Manager @ Nebius  score=28  → rejected
+12:30:14  INFO     run_daily  === AUTO-APPLY ===
+12:30:14  INFO     run_daily  1 job(s) to attempt
+12:30:18  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:30:18  INFO     job_pipeline.auto_apply  auto_apply: Project Manager (Contractor, part-time) - French-speaking @ P1 Security  [generic]
+12:30:24  INFO     run_daily  Project Manager (Contractor, part-time) - French-speaking → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
