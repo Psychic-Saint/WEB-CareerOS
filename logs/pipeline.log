@@ -5219,3 +5219,60 @@ Process @ SandForce  score=15  → rejected
 12:30:18  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 12:30:18  INFO     job_pipeline.auto_apply  auto_apply: Project Manager (Contractor, part-time) - French-speaking @ P1 Security  [generic]
 12:30:24  INFO     run_daily  Project Manager (Contractor, part-time) - French-speaking → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:51:02  INFO     run_daily  === DISCOVERY ===
+12:51:03  INFO     job_pipeline.discovery  RemoteOK: 6 matching
+12:51:03  INFO     job_pipeline.discovery  Jobicy: 6 matching
+12:51:04  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+12:51:04  INFO     job_pipeline.discovery  WeWorkRemotely: 5 matching
+12:51:05  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+12:51:05  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+12:51:05  INFO     job_pipeline.discovery  Himalayas: 0 matching
+12:51:05  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+12:51:20  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+12:51:20  INFO     job_pipeline.discovery  Total unique jobs across all sources: 17
+12:51:20  INFO     run_daily  Discovered 17 total, 7 new
+12:51:20  INFO     run_daily  === SCORING ===
+12:51:25  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:25  INFO     run_daily  ✓ Medical Guardian: Member Support Specialist @ Unknown  score=48  → approved
+12:51:30  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:30  INFO     run_daily  ✗ Credit Model Validation Manager (Machine Learning & NPV Models) @ Monzo  score=28  → rejected
+12:51:34  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:34  INFO     run_daily  ✓ Senior Project Manager - Product & Tech @ Convera  score=62  → approved
+12:51:38  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:38  INFO     run_daily  ✓ Senior Product Learning Expert - Accounting training @ Tekion  score=42  → approved
+12:51:42  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:42  INFO     run_daily  ✓ Senior Product Learning Expert - Automotive Retail/CRM training @ Tekion  score=52  → approved
+12:51:47  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:47  INFO     run_daily  ✓ Snr. Talent Management Program Manager @ KnowBe4, Inc.  score=52  → approved
+12:51:51  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:51  INFO     run_daily  ✓ Client Support Specialist @ Lyra Health  score=42  → approved
+12:51:51  INFO     run_daily  === AUTO-APPLY ===
+12:51:51  INFO     run_daily  6 job(s) to attempt
+12:51:55  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:51:55  INFO     job_pipeline.auto_apply  auto_apply: Senior Project Manager - Product & Tech @ Convera  [generic]
+12:52:01  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:52:01  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:52:03  INFO     run_daily  Senior Project Manager - Product & Tech → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:52:09  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:52:09  INFO     job_pipeline.auto_apply  auto_apply: Senior Product Learning Expert - Automotive Retail/CRM training @ Tekion  [generic]
+12:52:15  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:52:16  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:52:17  INFO     run_daily  Senior Product Learning Expert - Automotive Retail/CRM training → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:52:23  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:52:23  INFO     job_pipeline.auto_apply  auto_apply: Snr. Talent Management Program Manager @ KnowBe4, Inc.  [generic]
+12:52:29  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:52:30  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:52:31  INFO     run_daily  Snr. Talent Management Program Manager → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:52:37  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:52:37  INFO     job_pipeline.auto_apply  auto_apply: Medical Guardian: Member Support Specialist @ Unknown  [generic]
+12:52:42  INFO     run_daily  Medical Guardian: Member Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:52:48  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:52:48  INFO     job_pipeline.auto_apply  auto_apply: Senior Product Learning Expert - Accounting training @ Tekion  [generic]
+12:52:54  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:52:55  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:52:56  INFO     run_daily  Senior Product Learning Expert - Accounting training → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+12:53:02  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+12:53:02  INFO     job_pipeline.auto_apply  auto_apply: Client Support Specialist @ Lyra Health  [generic]
+12:53:08  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
+12:53:09  INFO     job_pipeline.auto_apply  ✓ CV attached
+12:53:09  INFO     run_daily  Client Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
