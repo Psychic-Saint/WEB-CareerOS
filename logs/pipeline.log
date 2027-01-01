@@ -5276,3 +5276,20 @@ Process @ SandForce  score=15  → rejected
 12:53:08  INFO     job_pipeline.auto_apply  Clicked Apply button via: a:has-text("Apply for this Job")
 12:53:09  INFO     job_pipeline.auto_apply  ✓ CV attached
 12:53:09  INFO     run_daily  Client Support Specialist → escalated  (fill_rate_too_low (0/6 = 0% < 40%))
+13:22:13  INFO     run_daily  === DISCOVERY ===
+13:22:14  INFO     job_pipeline.discovery  RemoteOK: 6 matching
+13:22:14  INFO     job_pipeline.discovery  Jobicy: 1 matching
+13:22:15  INFO     job_pipeline.discovery  Arbeitnow: 0 matching
+13:22:15  INFO     job_pipeline.discovery  WeWorkRemotely: 2 matching
+13:22:16  INFO     job_pipeline.discovery  WorkingNomads: 0 matching
+13:22:16  WARNING  job_pipeline.discovery  Himalayas fetch failed (page 1): 404 Client Error: Not Found for url: https://himalayas.app/api/jobs?limit=100&page=1
+13:22:16  INFO     job_pipeline.discovery  Himalayas: 0 matching
+13:22:16  INFO     job_pipeline.discovery  Jobspresso: 0 matching
+13:22:31  WARNING  job_pipeline.discovery  Remote.co fetch failed: HTTPSConnectionPool(host='remote.co', port=443): Read timed out. (read timeout=15)
+13:22:31  INFO     job_pipeline.discovery  Total unique jobs across all sources: 9
+13:22:31  INFO     run_daily  Discovered 9 total, 1 new
+13:22:31  INFO     run_daily  === SCORING ===
+13:22:36  INFO     httpx2  HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+13:22:36  INFO     run_daily  ✗ Technical Project Manager (Managed Kubernetes) @ Nebius  score=28  → rejected
+13:22:36  INFO     run_daily  === AUTO-APPLY ===
+13:22:36  INFO     run_daily  No approved jobs ready
